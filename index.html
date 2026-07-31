@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Sign Up & Sign In</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="form-container" id="signupBox">
+
+<h2>Create Account</h2>
+
+<form id="signupForm">
+
+<input type="text" id="name" placeholder="Full Name">
+<small id="nameError"></small>
+
+<input type="email" id="email" placeholder="Email">
+<small id="emailError"></small>
+
+<input type="text" id="phone" placeholder="Phone Number">
+<small id="phoneError"></small>
+
+<input type="text" id="city" placeholder="Location / City">
+<small id="cityError"></small>
+
+<input type="password" id="password" placeholder="Password">
+<small id="passwordError"></small>
+
+<input type="password" id="confirmPassword" placeholder="Confirm Password">
+<small id="confirmError"></small>
+
+<button type="submit">Sign Up</button>
+
+<p>Already have an account?
+<a href="#" id="showLogin">Sign In</a>
+</p>
+
+</form>
+
+</div>
+
+<div class="form-container hidden" id="loginBox">
+
+<h2>Sign In</h2>
+
+<form id="loginForm">
+
+<input type="email" id="loginEmail" placeholder="Email">
+<small id="loginEmailError"></small>
+
+<input type="password" id="loginPassword" placeholder="Password">
+<small id="loginPasswordError"></small>
+
+<button type="submit">Sign In</button>
+
+<p>Don't have an account?
+<a href="#" id="showSignup">Sign Up</a>
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
